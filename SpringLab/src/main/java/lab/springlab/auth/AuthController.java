@@ -34,7 +34,6 @@ public class AuthController {
     @PostMapping("/login")
     public ResponseEntity<UserResponse> login(
 
-
             @RequestBody @Valid LoginRequest request,
             HttpServletRequest servletRequest
     ) {

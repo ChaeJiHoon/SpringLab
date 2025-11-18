@@ -35,3 +35,7 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### 민감한 정보 파일 ##
+src/main/resources/application*.properties
+src/main/resources/application*.yml

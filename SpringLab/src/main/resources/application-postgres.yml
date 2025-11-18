@@ -1,0 +1,14 @@
+# src/main/resources/application-postgres.yml
+spring:
+  config:
+    activate:
+      on-profile: postgres   # 이 파일은 postgres 프로파일일 때만 활성화
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/spring_lab
+    username: postgres      # Docker/로컬 설치할 때 설정한 계정
+    password: 비밀번호
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
